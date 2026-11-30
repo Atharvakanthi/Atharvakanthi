@@ -23,7 +23,7 @@ I lead a three-person data science team at **Avacasa**, a proptech company. We w
 
 | Project | What it does | Tools |
 |---|---|---|
-| [**Location YouTube Intelligence System**](https://github.com/Atharvakanthi/Location-YouTube-Intelligence-System) | Eight-stage pipeline that tracks content and audience sentiment for hill-station property markets; 27,000+ videos | Python, LangGraph, SQLite, Pydantic, YouTube Data API |
+| [**Location YouTube Intelligence System**](https://github.com/Atharvakanthi/Location-YouTube-Intelligence-System) | Eight-stage pipeline that tracks content and audience sentiment for hill-station property markets; 29,000+ videos | Python, LangGraph, SQLite, Pydantic, YouTube Data API |
 | [**NYC Real Estate Market Analysis**](https://github.com/Atharvakanthi/nyc-real-estate-market-analysis) | 667K property sales cleaned and analysed: price per square foot, year-on-year trends, rankings, dashboard | SQL (DuckDB, PostgreSQL), Python, Plotly |
 | [**Property Underwriting Model**](https://github.com/Atharvakanthi/property-underwriting-model) | Seven-tab development model with IRR and NPV, exit scenarios and a sensitivity grid (illustrative figures) | Excel, Python (openpyxl) |
 | [**Seller Onboarding Case Study**](https://github.com/Atharvakanthi/ba-seller-onboarding-case-study) | Business requirements document, process maps, 12 user stories and a KPI framework (fictional company) | BRD, Mermaid, user stories |
